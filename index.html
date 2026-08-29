@@ -954,10 +954,8 @@ function prev(){
   else goto(cur-1, true);
 }
 
-$("#viewport").addEventListener("click", function(e){
-  if(e.target.closest("[data-nostep]")) return;
-  next();
-});
+/* Click-to-advance is intentionally disabled so text can be selected and copied.
+   Advance with the keyboard (arrows / space / PageDown) or the on-screen buttons. */
 $("#bNext").addEventListener("click", function(e){ e.stopPropagation(); next(); });
 $("#bPrev").addEventListener("click", function(e){ e.stopPropagation(); prev(); });
 $("#bOver").addEventListener("click", function(e){ e.stopPropagation(); $("#over").classList.toggle("on"); });
